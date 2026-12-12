@@ -47,7 +47,7 @@ on:
       - tests/differential.py
 
 env:
-  CANCHO_REV: 502a57d0f0e29a485be8b1886d4d17fa33c7fa5d
+  CANCHO_REV: 431f76288e9bbcfa361f608e1355b55b2de25523
 
 jobs:
   # One job for each file of mutants: they build the cache once for each mutant, and all of them in one job no longer fit an hour.

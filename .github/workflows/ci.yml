@@ -8,11 +8,11 @@ on:
 env:
   # The compiler these sources are built and tested with: part of the contract, since a source file does not
   # record which `std` it was written against. This is cancho's main at 502a57d, and the compiler is the one written in cancho (built from its seed with clang, not by cargo).
-  CANCHO_REV: 502a57d0f0e29a485be8b1886d4d17fa33c7fa5d
+  CANCHO_REV: 431f76288e9bbcfa361f608e1355b55b2de25523
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # Redis 7.0, the oracle: ubuntu-latest is 26.04 since, with Redis 8
     # A step that hangs (a package mirror that does not answer, once, held a job for GitHub's six hours) fails instead.
     timeout-minutes: 90
     steps:

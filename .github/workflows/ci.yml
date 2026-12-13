@@ -12,7 +12,7 @@ env:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # Redis 7.0, the oracle: ubuntu-latest is 26.04 since, with Redis 8
     # A step that hangs (a package mirror that does not answer, once, held a job for GitHub's six hours) fails instead.
     timeout-minutes: 90
     steps:

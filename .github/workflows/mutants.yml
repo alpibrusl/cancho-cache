@@ -57,7 +57,7 @@ jobs:
       fail-fast: false
       matrix:
         harness: [txn, pieces, keyspace, string, slowlog, clients, latency, monitor, persist, policy, aof]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     # A step that hangs (a package mirror that does not answer, once, held a job for GitHub's six hours) fails instead.
     timeout-minutes: 60
     steps:
@@ -108,7 +108,7 @@ jobs:
   mutants:
     needs: harness
     if: ${{ always() }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Every harness passed
         run: |
